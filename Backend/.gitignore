@@ -1,0 +1,4 @@
+node_modules
+# Keep environment variables out of version control
+marine-booth-455620-g5-87b94433b0f0.json
+.env

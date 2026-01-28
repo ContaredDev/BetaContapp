@@ -1,0 +1,35 @@
+INFORME FINANCIERO
+ESTADO ECONÓMICO AGENCIA DE EMPRENDIMIENTO SC PUNTO DIGITAL S.A.S. FEBRERO 2025
+Acumulados
+CUENTA	CIFRAS ACUMULADAS DEL CORTE ANTERIOR	CIFRAS MES ACTUAL	CIFRAS AL CORTE ACTUAL
+Ingresos	289,494,143	999,999,999	349,899,209
+Gastos Administración	15,979,482	2,823,297	18,802,778
+Gastos Ventas	88,034,217	6,586,150	94,620,367
+Gastos Financieros / Diversos	54,857,475	540,319	55,397,794
+Costos Operativos	176,054,568	0	176,054,568
+Costos Producción (M. Obra)	0	0	0
+UTILIDAD/PERDIDA	-45,431,599	50,455,300	5,023,701
+Impuestos
+Impuestos Renta Proyectado	9,213,364
+Autoretenciones Vigencia y Retefuentes a Favor	16,861,654
+Saldo a Favor	2,596,290
+Gastos No Deducibles	49,700,457
+Obligaciones Tributarias
+Retenciones en la Fuente a Pagar	732,803
+Retenciones de ICA a Pagar	22,250
+Total Retenciones a Pagar	755,053
+IVA
+Saldo Estimado IVA	Saldo a Pagar: 4,669,693
+Provisiones Laborales
+CUENTA	VALOR ACUMULADO AL CORTE
+Total Provisiones Laborales	8,239,961
+Cesantias	3,375,000
+Intereses Cesantias	869,671
+Vacaciones	2,870,290
+Prima de Servicios	1,125,000
+Otros Datos a Tener en Cuenta
+CUENTA	VALOR ACUMULADO AL CORTE
+Total Cartera (Cuentas por Cobrar a la Fecha)	65,321,364
+Total Proveedores (Cuentas por Pagar a la Fecha)	1,485,751
+Total otras Cuentas por Pagar	5,693,340
+Deudas con Socios	0

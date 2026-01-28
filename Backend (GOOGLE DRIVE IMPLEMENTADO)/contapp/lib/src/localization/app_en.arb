@@ -1,0 +1,6 @@
+{
+  "appTitle": "contapp",
+  "@appTitle": {
+    "description": "The title of the application"
+  }
+}
